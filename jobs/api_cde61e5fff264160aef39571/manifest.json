@@ -1,0 +1,27 @@
+{
+  "job_id": "api_cde61e5fff264160aef39571",
+  "mode": "zip_split",
+  "file_url": "https://free-dl10.myalphadl.com/_Of40agmohb4OZcQXwt_Ig/Suits_S01E04_720p_BluRay_Pahe.mkv",
+  "suggested_filename": "Suits_S01E04_720p_BluRay_Pahe.mkv",
+  "total_size_bytes": 262777025,
+  "created_at_utc": "2026-06-01T20:52:44.303336+00:00",
+  "zip_folder": "jobs/api_cde61e5fff264160aef39571/zip",
+  "zip_main_file": "Suits_S01E04_720p_BluRay_Pahe_split.zip",
+  "zip_parts": [
+    {
+      "name": "Suits_S01E04_720p_BluRay_Pahe_split.z01",
+      "path": "jobs/api_cde61e5fff264160aef39571/zip/Suits_S01E04_720p_BluRay_Pahe_split.z01",
+      "size_bytes": 94371840
+    },
+    {
+      "name": "Suits_S01E04_720p_BluRay_Pahe_split.z02",
+      "path": "jobs/api_cde61e5fff264160aef39571/zip/Suits_S01E04_720p_BluRay_Pahe_split.z02",
+      "size_bytes": 94371840
+    },
+    {
+      "name": "Suits_S01E04_720p_BluRay_Pahe_split.zip",
+      "path": "jobs/api_cde61e5fff264160aef39571/zip/Suits_S01E04_720p_BluRay_Pahe_split.zip",
+      "size_bytes": 74033565
+    }
+  ]
+}
